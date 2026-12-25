@@ -1,0 +1,29 @@
+{
+  "name": "krishi-help",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "concurrently -k -n API,WEB \"npm:api\" \"npm:web\"",
+    "api": "python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload",
+    "web": "expo start --web --host lan",
+    "android": "expo run:android",
+    "start:mobile": "expo start",
+    "check:backend": "python -m compileall -q backend"
+  },
+  "dependencies": {
+    "expo": "~54.0.0",
+    "expo-image-picker": "~17.0.8",
+    "expo-speech": "~14.0.7",
+    "expo-status-bar": "~3.0.8",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-web": "~0.21.0",
+    "@react-native-voice/voice": "3.2.4"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "babel-preset-expo": "~54.0.10"
+  }
+}
