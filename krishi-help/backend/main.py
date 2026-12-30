@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel,Field
 import httpx
 from database import init,conn
-from .assistant import respond
+from assistant import respond
 from .config import KEY,MODEL
 app=FastAPI(title='KRISHI-HELP API',version='1.0')
 app.add_middleware(CORSMiddleware,allow_origins=['*'],allow_methods=['*'],allow_headers=['*'])
