@@ -1,1 +1,0 @@
-const BASE=(typeof process!=='undefined'&&process.env?.EXPO_PUBLIC_API_URL)||'http://127.0.0.1:8000'; export async function api(path,options={}){const h=options.body instanceof FormData?{}:{'Content-Type':'application/json'};const r=await fetch(BASE+path,{...options,headers:h});if(!r.ok)throw new Error(await r.text());return r.json();}

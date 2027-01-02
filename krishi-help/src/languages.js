@@ -1,3 +1,0 @@
-export const LANGUAGES=[['hi','हिन्दी'],['en','English'],['kn','ಕನ್ನಡ'],['te','తెలుగు'],['ta','தமிழ்'],['bn','বাংলা'],['mr','मराठी'],['gu','ગુજરાતી'],['pa','ਪੰਜਾਬੀ'],['ml','മലയാളം']];
-const T={hi:{home:'होम',soil:'मिट्टी',crops:'फसल',weather:'मौसम',doctor:'फसल डॉक्टर',irrigation:'सिंचाई',finance:'खर्च',mandi:'मंडी',calendar:'कैलेंडर',support:'किसान सहायता',assistant:'किसान सहायक',send:'भेजें'},kn:{home:'ಮುಖಪುಟ',soil:'ಮಣ್ಣು',crops:'ಬೆಳೆಗಳು',weather:'ಹವಾಮಾನ',doctor:'ಬೆಳೆ ವೈದ್ಯ',irrigation:'ನೀರಾವರಿ',finance:'ವೆಚ್ಚ',mandi:'ಮಾರುಕಟ್ಟೆ',calendar:'ಕ್ಯಾಲೆಂಡರ್',support:'ರೈತ ಸಹಾಯ',assistant:'ರೈತ ಸಹಾಯಕ',send:'ಕಳುಹಿಸಿ'}};
-export const tr=(k,l)=>T[l]?.[k]||T.hi[k]||k;
