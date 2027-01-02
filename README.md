@@ -1,6 +1,6 @@
-# KRISHI-HELP — Browser Edition
+# KRISHI-HELP 
 
-A hardware-free smart agriculture dashboard built with **HTML, CSS and vanilla JavaScript**. It runs directly in a modern browser and stores farmer-entered records in `localStorage`.
+A hardware-free smart agriculture dashboard built with **HTML, CSS and vanilla JavaScript**. stores farmer-entered records in `localStorage`.
 
 ## Included modules
 - Dashboard with farm summary and finance chart
